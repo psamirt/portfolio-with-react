@@ -5,7 +5,7 @@
 		"title": "Algo Grill",
 		"description": "Aplicación dedicada la creación y búsqueda de descripción de videojuegos.",
 		"link": "https://algogrill.vercel.app/",
-		"linkText": "Algo Grill",
+		"linkText": "Ir a Algo Grill",
 		"technologies": [
 			{
 				"icon": "BiLogoTypescript",
@@ -40,7 +40,7 @@
 		"title": "Gamer Zone",
 		"description": "Aplicación dedicada la creación y búsqueda de descripción de videojuegos.",
 		"link": "https://gamezone-six.vercel.app/",
-		"linkText": "Gamer Zone",
+		"linkText": "Ir a Gamer Zone",
 		"technologies": [
 			{
 				"icon": "BiLogoJavascript",
@@ -81,7 +81,7 @@
 		"title": "ReStore",
 		"description": "E-commerce inspirada en venta de artefactos tecnológicos reutilizables.",
 		"link": "https://re-store-six.vercel.app/",
-		"linkText": "ReStore",
+		"linkText": "Ir a ReStore",
 		"technologies": [
 			{
 				"icon": "BiLogoJavascript",
@@ -156,8 +156,8 @@
 		"image": "videos/gestionCarClip.mp4",
 		"title": "Gestion Car",
 		"description": "Pagina dedicada a la gestión de clientes para talleres automotrices",
-		"link": "https://github.com/psamirt/proceso-seleccion",
-		"linkText": "Ver en GitHub",
+		"link": "https://gestioncar.cl/",
+		"linkText": "ir a Gestion Car",
 		"technologies": [
 			{
 				"icon": "BiLogoReact",
@@ -189,8 +189,7 @@
 				"size": 35,
 				"className": "text-orange-600"
 			}
-		],
-		"github": "https://github.com/psamirt/proceso-seleccion"
+		]
 	},
 	{
 		"id": "6",
@@ -198,7 +197,7 @@
 		"title": "Crucigrama",
 		"description": "Crucigrama interactivo con lógica de juego y temporizador.",
 		"link": "https://prueba-perubn.vercel.app/",
-		"linkText": "Ver en GitHub",
+		"linkText": "Probar el Crucigrama",
 		"technologies": [
 			{
 				"icon": "BiLogoReact",
@@ -227,7 +226,7 @@
 		"title": "Iderma Capilar",
 		"description": "Aplicación web dedicada diseñada y desarrollada para la clínica de la belleza Iderma Capilar",
 		"link": "https://test.idermacapilar.pe",
-		"linkText": "Ver en GitHub",
+		"linkText": "Ir a Iderma Capilar",
 		"technologies": [
 			{
 				"icon": "BiLogoReact",
@@ -271,7 +270,53 @@
 				"size": 35,
 				"className": "text-green-600"
 			}
-		],
-		"github": "https://github.com/orgs/Iderma-Capilar/repositories"
+		]
+	},
+
+	{
+		"id": "8",
+		"image": "imagenes/khipu.png",
+		"title": "Khipu",
+		"description": "App móvil desarrollada para la gestión financiera empresarial.",
+		"link": "https://khipu.pe/",
+		"linkText": "Ir a Khipu",
+		"technologies": [
+			{
+				"icon": "TbBrandReactNative",
+				"name": "React Native",
+				"size": 35,
+				"className": "text-blue-400"
+			},
+			{
+				"icon": "SiStyleshare",
+				"name": "Stylesheet components",
+				"size": 35,
+				"className": "text-gray-600"
+			},
+			{
+				"icon": "BiLogoPostgresql",
+				"name": "PostgreSQL",
+				"size": 35,
+				"className": "text-green-700"
+			},
+			{
+				"icon": "SiPrisma",
+				"name": "Prisma",
+				"size": 35,
+				"className": "text-gray-800"
+			},
+			{
+				"icon": "DiGoogleCloudPlatform",
+				"name": "Google Cloud Platform",
+				"size": 35,
+				"className": "text-green-600"
+			},
+			{
+				"icon": "SiTypescript",
+				"name": "Typescript",
+				"size": 35,
+				"className": "text-blue-500"
+			}
+		]
 	}
 ]

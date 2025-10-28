@@ -1,5 +1,15 @@
 import * as Icons from 'react-icons/bi'
-import { SiNextdotjs, SiSass, SiReactquery, SiExpress } from 'react-icons/si'
+import {
+	SiNextdotjs,
+	SiSass,
+	SiReactquery,
+	SiExpress,
+	SiStyleshare,
+	SiPrisma,
+	SiTypescript,
+} from 'react-icons/si'
+import { TbBrandReactNative } from 'react-icons/tb'
+import { DiGoogleCloudPlatform } from 'react-icons/di'
 
 interface CardProps {
 	title: string
@@ -7,7 +17,7 @@ interface CardProps {
 	link: string
 	linkText: string
 	technologies: Technology[]
-	github: string
+	github?: string
 	image: string
 }
 
@@ -36,6 +46,11 @@ const iconMap = {
 	SiReactquery: SiReactquery,
 	SiExpress: SiExpress,
 	BiLogoNodejs: Icons.BiLogoNodejs,
+	TbBrandReactNative: TbBrandReactNative,
+	SiStyleshare: SiStyleshare,
+	SiPrisma: SiPrisma,
+	DiGoogleCloudPlatform: DiGoogleCloudPlatform,
+	SiTypescript: SiTypescript,
 }
 
 const Cards = ({
@@ -101,13 +116,15 @@ const Cards = ({
 					>
 						{linkText}
 					</a>
-					<a
-						href={github}
-						target='_blank'
-						className='text-white hover:text-gray-300 transition-colors duration-200'
-					>
-						<Icons.BiLogoGithub size={24} />
-					</a>
+					{github && (
+						<a
+							href={github}
+							target='_blank'
+							className='text-white hover:text-gray-300 transition-colors duration-200'
+						>
+							<Icons.BiLogoGithub size={24} />
+						</a>
+					)}
 				</div>
 			</div>
 		</div>
