@@ -55,7 +55,7 @@ const Navbar: React.FC = () => {
 					ref={devRef}
 					className='hidden cursor-pointer lg:flex items-center bg-white text-black rounded-full p-1 px-2 text-[14px] font-bold'
 				>
-					<p> Full stack Developer</p>
+					<p>Full Stack &amp; AI Developer</p>
 				</div>
 			</div>
 			<div

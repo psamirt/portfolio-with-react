@@ -1,23 +1,115 @@
 [
 	{
-		"id": "1",
-		"image": "imagenes/algoGrill.png",
-		"title": "Algo Grill",
-		"description": "Aplicación dedicada la creación y búsqueda de descripción de videojuegos.",
-		"link": "https://algogrill.vercel.app/",
-		"linkText": "Ir a Algo Grill",
+		"id": "9",
+		"image": "imagenes/aura-signature.png",
+		"title": "Aura Signature",
+		"description": "E-commerce de perfumes con agente de ventas con IA en WhatsApp, panel de administración y API propia.",
+		"link": "https://www.aurasignatureperu.com/",
+		"linkText": "Ir a Aura Signature",
 		"technologies": [
 			{
-				"icon": "BiLogoTypescript",
+				"icon": "SiNestjs",
+				"name": "NestJS",
+				"size": 35,
+				"className": "text-red-500"
+			},
+			{
+				"icon": "SiPrisma",
+				"name": "Prisma",
+				"size": 35,
+				"className": "text-gray-300"
+			},
+			{
+				"icon": "SiNextdotjs",
+				"name": "Next.js",
+				"size": 35,
+				"className": "text-slate-300"
+			},
+			{
+				"icon": "SiOpenai",
+				"name": "OpenAI API",
+				"size": 35,
+				"className": "text-gray-200"
+			},
+			{
+				"icon": "BiLogoWhatsapp",
+				"name": "WhatsApp API",
+				"size": 35,
+				"className": "text-green-500"
+			},
+			{
+				"icon": "BiLogoPostgresql",
+				"name": "PostgreSQL",
+				"size": 35,
+				"className": "text-sky-600"
+			}
+		]
+	},
+	{
+		"id": "8",
+		"image": "imagenes/khipu.png",
+		"title": "Khipu",
+		"description": "App móvil de gestión financiera empresarial, publicada en App Store y Google Play.",
+		"link": "https://khipu.pe/",
+		"linkText": "Ir a Khipu",
+		"technologies": [
+			{
+				"icon": "TbBrandReactNative",
+				"name": "React Native",
+				"size": 35,
+				"className": "text-blue-400"
+			},
+			{
+				"icon": "SiStyleshare",
+				"name": "Stylesheet components",
+				"size": 35,
+				"className": "text-gray-600"
+			},
+			{
+				"icon": "BiLogoPostgresql",
+				"name": "PostgreSQL",
+				"size": 35,
+				"className": "text-green-700"
+			},
+			{
+				"icon": "SiPrisma",
+				"name": "Prisma",
+				"size": 35,
+				"className": "text-gray-800"
+			},
+			{
+				"icon": "DiGoogleCloudPlatform",
+				"name": "Google Cloud Platform",
+				"size": 35,
+				"className": "text-green-600"
+			},
+			{
+				"icon": "SiTypescript",
 				"name": "Typescript",
 				"size": 35,
 				"className": "text-blue-500"
+			}
+		]
+	},
+	{
+		"id": "10",
+		"image": "imagenes/csbeaver.jpg",
+		"title": "CSBeaver",
+		"description": "Rediseño y desarrollo del sitio corporativo de una empresa de izaje, con catálogo y contenido editable.",
+		"link": "https://csbeaver.com",
+		"linkText": "Ir a CSBeaver",
+		"technologies": [
+			{
+				"icon": "SiNextdotjs",
+				"name": "Next.js",
+				"size": 35,
+				"className": "text-slate-300"
 			},
 			{
-				"icon": "BiLogoReact",
-				"name": "React",
+				"icon": "SiTypescript",
+				"name": "Typescript",
 				"size": 35,
-				"className": "text-blue-400"
+				"className": "text-blue-500"
 			},
 			{
 				"icon": "BiLogoTailwindCss",
@@ -26,28 +118,21 @@
 				"className": "text-teal-400"
 			},
 			{
-				"icon": "BiSolidFileCss",
-				"name": "CSS",
+				"icon": "SiFigma",
+				"name": "Figma",
 				"size": 35,
-				"className": "text-gray-600"
+				"className": "text-pink-500"
 			}
-		],
-		"github": "https://github.com/psamirt/algogrill"
+		]
 	},
 	{
-		"id": "2",
-		"image": "imagenes/homePageGZ.png",
-		"title": "Gamer Zone",
-		"description": "Aplicación dedicada la creación y búsqueda de descripción de videojuegos.",
-		"link": "https://gamezone-six.vercel.app/",
-		"linkText": "Ir a Gamer Zone",
+		"id": "7",
+		"image": "imagenes/iderma.png",
+		"title": "Iderma Capilar",
+		"description": "Plataforma web full stack para una clínica capilar, desplegada con Docker en VPS y AWS.",
+		"link": "https://test.idermacapilar.pe",
+		"linkText": "Ir a Iderma Capilar",
 		"technologies": [
-			{
-				"icon": "BiLogoJavascript",
-				"name": "Javascript",
-				"size": 35,
-				"className": "text-yellow-500"
-			},
 			{
 				"icon": "BiLogoReact",
 				"name": "React",
@@ -55,10 +140,10 @@
 				"className": "text-blue-400"
 			},
 			{
-				"icon": "BiLogoRedux",
-				"name": "Redux",
+				"icon": "SiDocker",
+				"name": "Docker",
 				"size": 35,
-				"className": "text-violet-600"
+				"className": "text-sky-500"
 			},
 			{
 				"icon": "BiSolidFileCss",
@@ -67,13 +152,70 @@
 				"className": "text-gray-600"
 			},
 			{
+				"icon": "BiLogoTailwindCss",
+				"name": "Tailwind",
+				"size": 35,
+				"className": "text-teal-400"
+			},
+			{
 				"icon": "BiLogoPostgresql",
 				"name": "PostgreSQL",
 				"size": 35,
-				"className": "text-sky-600"
+				"className": "text-green-700"
+			},
+			{
+				"icon": "SiExpress",
+				"name": "Express.js",
+				"size": 35,
+				"className": "text-gray-800"
+			},
+			{
+				"icon": "BiLogoNodejs",
+				"name": "Node.js",
+				"size": 35,
+				"className": "text-green-600"
 			}
-		],
-		"github": "https://github.com/psamirt/Gamer-Zone"
+		]
+	},
+	{
+		"id": "5",
+		"image": "videos/gestionCarClip.mp4",
+		"title": "Gestion Car",
+		"description": "Pagina dedicada a la gestión de clientes para talleres automotrices",
+		"link": "https://gestioncar.cl/",
+		"linkText": "ir a Gestion Car",
+		"technologies": [
+			{
+				"icon": "BiLogoReact",
+				"name": "React",
+				"size": 35,
+				"className": "text-blue-400"
+			},
+			{
+				"icon": "BiSolidFileCss",
+				"name": "CSS",
+				"size": 35,
+				"className": "text-gray-600"
+			},
+			{
+				"icon": "SiSass",
+				"name": "SASS",
+				"size": 35,
+				"className": "text-red-600"
+			},
+			{
+				"icon": "BiLogoBootstrap",
+				"name": "Bootstrap",
+				"size": 35,
+				"className": "text-purple-600"
+			},
+			{
+				"icon": "SiReactquery",
+				"name": "TanStack query",
+				"size": 35,
+				"className": "text-orange-600"
+			}
+		]
 	},
 	{
 		"id": "3",
@@ -123,42 +265,19 @@
 		"github": "https://github.com/psamirt/ReStore"
 	},
 	{
-		"id": "4",
-		"image": "imagenes/sesion.png",
-		"title": "Login Page",
-		"description": "Pagina para poder iniciar sesión usando Api rest, guards y lazyload",
-		"link": "https://github.com/psamirt/proceso-seleccion",
-		"linkText": "Ver en GitHub",
+		"id": "1",
+		"image": "imagenes/algoGrill.png",
+		"title": "Algo Grill",
+		"description": "Plantilla web para restaurantes y delivery, con menú, contacto y diseño responsivo.",
+		"link": "https://algogrill.vercel.app/",
+		"linkText": "Ir a Algo Grill",
 		"technologies": [
 			{
-				"icon": "BiLogoAngular",
-				"name": "Angular",
+				"icon": "BiLogoTypescript",
+				"name": "Typescript",
 				"size": 35,
-				"className": "text-red-500"
+				"className": "text-blue-500"
 			},
-			{
-				"icon": "BiSolidFileCss",
-				"name": "CSS",
-				"size": 35,
-				"className": "text-gray-600"
-			},
-			{
-				"icon": "BiLogoHtml5",
-				"name": "HTML5",
-				"size": 35,
-				"className": "text-orange-600"
-			}
-		],
-		"github": "https://github.com/psamirt/proceso-seleccion"
-	},
-	{
-		"id": "5",
-		"image": "videos/gestionCarClip.mp4",
-		"title": "Gestion Car",
-		"description": "Pagina dedicada a la gestión de clientes para talleres automotrices",
-		"link": "https://gestioncar.cl/",
-		"linkText": "ir a Gestion Car",
-		"technologies": [
 			{
 				"icon": "BiLogoReact",
 				"name": "React",
@@ -166,30 +285,60 @@
 				"className": "text-blue-400"
 			},
 			{
+				"icon": "BiLogoTailwindCss",
+				"name": "Tailwind",
+				"size": 35,
+				"className": "text-teal-400"
+			},
+			{
+				"icon": "BiSolidFileCss",
+				"name": "CSS",
+				"size": 35,
+				"className": "text-gray-600"
+			}
+		],
+		"github": "https://github.com/psamirt/algogrill"
+	},
+	{
+		"id": "2",
+		"image": "imagenes/homePageGZ.png",
+		"title": "Gamer Zone",
+		"description": "Aplicación para buscar videojuegos y registrar nuevos títulos, con backend propio.",
+		"link": "https://gamezone-six.vercel.app/",
+		"linkText": "Ir a Gamer Zone",
+		"technologies": [
+			{
+				"icon": "BiLogoJavascript",
+				"name": "Javascript",
+				"size": 35,
+				"className": "text-yellow-500"
+			},
+			{
+				"icon": "BiLogoReact",
+				"name": "React",
+				"size": 35,
+				"className": "text-blue-400"
+			},
+			{
+				"icon": "BiLogoRedux",
+				"name": "Redux",
+				"size": 35,
+				"className": "text-violet-600"
+			},
+			{
 				"icon": "BiSolidFileCss",
 				"name": "CSS",
 				"size": 35,
 				"className": "text-gray-600"
 			},
 			{
-				"icon": "SiSass",
-				"name": "SASS",
+				"icon": "BiLogoPostgresql",
+				"name": "PostgreSQL",
 				"size": 35,
-				"className": "text-red-600"
-			},
-			{
-				"icon": "BiLogoBootstrap",
-				"name": "Bootstrap",
-				"size": 35,
-				"className": "text-purple-600"
-			},
-			{
-				"icon": "SiReactquery",
-				"name": "TanStack query",
-				"size": 35,
-				"className": "text-orange-600"
+				"className": "text-sky-600"
 			}
-		]
+		],
+		"github": "https://github.com/psamirt/Gamer-Zone"
 	},
 	{
 		"id": "6",
@@ -221,24 +370,18 @@
 		"github": "https://github.com/psamirt/prueba-perubn"
 	},
 	{
-		"id": "7",
-		"image": "imagenes/iderma.png",
-		"title": "Iderma Capilar",
-		"description": "Aplicación web dedicada diseñada y desarrollada para la clínica de la belleza Iderma Capilar",
-		"link": "https://test.idermacapilar.pe",
-		"linkText": "Ir a Iderma Capilar",
+		"id": "4",
+		"image": "imagenes/sesion.png",
+		"title": "Login Page",
+		"description": "Pagina para poder iniciar sesión usando Api rest, guards y lazyload",
+		"link": "https://github.com/psamirt/proceso-seleccion",
+		"linkText": "Ver en GitHub",
 		"technologies": [
 			{
-				"icon": "BiLogoReact",
-				"name": "React",
+				"icon": "BiLogoAngular",
+				"name": "Angular",
 				"size": 35,
-				"className": "text-blue-400"
-			},
-			{
-				"icon": "BiLogoNodejs",
-				"name": "Gsap",
-				"size": 35,
-				"className": "text-green-600"
+				"className": "text-red-500"
 			},
 			{
 				"icon": "BiSolidFileCss",
@@ -247,76 +390,12 @@
 				"className": "text-gray-600"
 			},
 			{
-				"icon": "BiLogoTailwindCss",
-				"name": "Tailwind",
+				"icon": "BiLogoHtml5",
+				"name": "HTML5",
 				"size": 35,
-				"className": "text-teal-400"
-			},
-			{
-				"icon": "BiLogoPostgresql",
-				"name": "PostgreSQL",
-				"size": 35,
-				"className": "text-green-700"
-			},
-			{
-				"icon": "SiExpress",
-				"name": "Express.js",
-				"size": 35,
-				"className": "text-gray-800"
-			},
-			{
-				"icon": "BiLogoNodejs",
-				"name": "Node.js",
-				"size": 35,
-				"className": "text-green-600"
+				"className": "text-orange-600"
 			}
-		]
-	},
-
-	{
-		"id": "8",
-		"image": "imagenes/khipu.png",
-		"title": "Khipu",
-		"description": "App móvil desarrollada para la gestión financiera empresarial.",
-		"link": "https://khipu.pe/",
-		"linkText": "Ir a Khipu",
-		"technologies": [
-			{
-				"icon": "TbBrandReactNative",
-				"name": "React Native",
-				"size": 35,
-				"className": "text-blue-400"
-			},
-			{
-				"icon": "SiStyleshare",
-				"name": "Stylesheet components",
-				"size": 35,
-				"className": "text-gray-600"
-			},
-			{
-				"icon": "BiLogoPostgresql",
-				"name": "PostgreSQL",
-				"size": 35,
-				"className": "text-green-700"
-			},
-			{
-				"icon": "SiPrisma",
-				"name": "Prisma",
-				"size": 35,
-				"className": "text-gray-800"
-			},
-			{
-				"icon": "DiGoogleCloudPlatform",
-				"name": "Google Cloud Platform",
-				"size": 35,
-				"className": "text-green-600"
-			},
-			{
-				"icon": "SiTypescript",
-				"name": "Typescript",
-				"size": 35,
-				"className": "text-blue-500"
-			}
-		]
+		],
+		"github": "https://github.com/psamirt/proceso-seleccion"
 	}
 ]

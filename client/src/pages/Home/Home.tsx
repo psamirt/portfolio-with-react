@@ -156,9 +156,12 @@ const Home = (): JSX.Element => {
 	// Animación de proyectos
 	const setupProjectsAnimation = useCallback(() => {
 		if (refs.projects.current && refs.cards.current) {
-			const totalCardsWidth = refs.cards.current.scrollWidth
-			const visibleContainerWidth = refs.projects.current.offsetWidth
-			const scrollDistance = totalCardsWidth - visibleContainerWidth
+			const cards = refs.cards.current
+			const projects = refs.projects.current
+			// Se calcula en cada refresh: el ancho real depende de imágenes y fuentes
+			// que terminan de cargar después del montaje.
+			const scrollDistance = (): number =>
+				Math.max(0, cards.scrollWidth - projects.offsetWidth)
 
 			gsap.from('.cards', {
 				opacity: 0,
@@ -172,31 +175,44 @@ const Home = (): JSX.Element => {
 			})
 
 			gsap.to('.titulo-experiencias', {
-				x: () => `-${scrollDistance}`,
+				x: () => -scrollDistance(),
 				ease: 'none',
 				scrollTrigger: {
-					trigger: refs.projects.current,
+					trigger: projects,
 					start: 'top top',
-					end: () => `+=${scrollDistance}`,
+					end: () => `+=${scrollDistance()}`,
 					scrub: 4,
+					invalidateOnRefresh: true,
 				},
 			})
 
-			if (scrollDistance > 0) {
-				gsap.to(refs.cards.current, {
-					x: -scrollDistance,
-					ease: 'none',
-					scrollTrigger: {
-						trigger: refs.projects.current,
-						start: 'top top',
-						end: () => `+=${scrollDistance}`,
-						pin: true,
-						scrub: 4,
-						anticipatePin: 1,
-						invalidateOnRefresh: true,
-					},
-				})
-			}
+			gsap.to(cards, {
+				x: () => -scrollDistance(),
+				ease: 'none',
+				scrollTrigger: {
+					trigger: projects,
+					start: 'top top',
+					end: () => `+=${scrollDistance()}`,
+					pin: true,
+					scrub: 4,
+					anticipatePin: 1,
+					invalidateOnRefresh: true,
+				},
+			})
+
+			// Recalcular cuando terminen de cargar fuentes e imágenes
+			const pendingImages = Array.from(cards.querySelectorAll('img'))
+				.filter(img => !img.complete)
+				.map(
+					img =>
+						new Promise<void>(resolve => {
+							img.addEventListener('load', () => resolve(), { once: true })
+							img.addEventListener('error', () => resolve(), { once: true })
+						})
+				)
+			void Promise.all([document.fonts.ready, ...pendingImages]).then(() =>
+				ScrollTrigger.refresh()
+			)
 		}
 	}, [])
 
@@ -241,14 +257,14 @@ const Home = (): JSX.Element => {
 								ref={refs.dev}
 								className='hidden cursor-pointer lg:flex items-center bg-white text-black rounded-full p-1 px-2 text-[14px] font-bold'
 							>
-								<p>Full stack Developer</p>
+								<p>Full Stack &amp; AI Developer</p>
 							</div>
 						</div>
 						<p className='text-description text-sm md:text-base lg:text-2xl font-nunito leading-relaxed'>
-							Transformo ideas en experiencias digitales. Como Full Stack
-							Developer, creo aplicaciones modernas, eficientes y enfocadas en
-							el usuario. Me apasiona aprender, colaborar y construir tecnología
-							con propósito.
+							Construyo productos completos: web, apps móviles y backend en la
+							nube. Hoy integro IA en soluciones reales, desde agentes
+							conversacionales con LLMs hasta desarrollo asistido por agentes,
+							para entregar más rápido y resolver problemas de negocio.
 						</p>
 					</div>
 				</div>
@@ -267,7 +283,10 @@ const Home = (): JSX.Element => {
 					<div ref={refs.cards} className='flex gap-8 md:gap-20 lg:gap-52 px-4 relative z-50'>
 						<div className='flex-shrink-0 w-[50px] md:w-[150px] lg:w-[300px]' />
 						{projectsData.map((project, index) => (
-							<div key={index} className='cards flex-shrink-0'>
+							<div
+								key={index}
+								className='cards flex-shrink-0 w-[85vw] sm:w-[420px] lg:w-[560px]'
+							>
 								<Cards {...project} />
 							</div>
 						))}

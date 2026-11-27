@@ -58,7 +58,7 @@ function SocialMedia() {
 							initial={{ scale: 0 }}
 							animate={{ scale: 1 }}
 							transition={{ delay: 0.4 }}
-							href='/CV.Samir.pdf'
+							href='/CV-Samir.pdf'
 							download='CV-Paolo-Tello.pdf'
 							className='bg-yellow-500 dark:bg-purple-600 p-3 rounded-full text-white shadow-md hover:scale-110 transition-transform duration-200'
 						>

@@ -7,6 +7,10 @@ import {
 	SiStyleshare,
 	SiPrisma,
 	SiTypescript,
+	SiOpenai,
+	SiDocker,
+	SiFigma,
+	SiNestjs,
 } from 'react-icons/si'
 import { TbBrandReactNative } from 'react-icons/tb'
 import { DiGoogleCloudPlatform } from 'react-icons/di'
@@ -51,6 +55,11 @@ const iconMap = {
 	SiPrisma: SiPrisma,
 	DiGoogleCloudPlatform: DiGoogleCloudPlatform,
 	SiTypescript: SiTypescript,
+	SiOpenai: SiOpenai,
+	SiDocker: SiDocker,
+	SiFigma: SiFigma,
+	SiNestjs: SiNestjs,
+	BiLogoWhatsapp: Icons.BiLogoWhatsapp,
 }
 
 const Cards = ({
